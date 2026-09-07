@@ -15,6 +15,7 @@ internal sealed class AgentModule : Module
     private NamedPipeBridgeServer? _server;
     private CancellationTokenSource? _cts;
     private Task? _runTask;
+    private GeoVaultDispatchBoundary? _privacyBoundary;
 
     internal static AgentModule Current =>
         (AgentModule)FrameworkApplication.FindModule(ModuleId);
@@ -25,9 +26,9 @@ internal sealed class AgentModule : Module
         _server = new NamedPipeBridgeServer(
             BridgeProtocol.DefaultPipeName,
             () => RuntimeCredentials.Load(RuntimeCredentialLocator.GetPath()).Token);
-        var dispatcher = new ArcGisOperationDispatcher();
+        _privacyBoundary = new GeoVaultDispatchBoundary();
         _runTask = ObserveRunTaskAsync(
-            _server.RunAsync(dispatcher.DispatchAsync, _cts.Token),
+            _server.RunAsync(_privacyBoundary.DispatchAsync, _cts.Token),
             _cts.Token);
         return true;
     }
@@ -57,7 +58,7 @@ internal sealed class AgentModule : Module
             + $"ArcGIS Pro 版本：{arcGisVersion}";
     }
 
-    private static async Task ObserveRunTaskAsync(Task runTask, CancellationToken ct)
+    private async Task ObserveRunTaskAsync(Task runTask, CancellationToken ct)
     {
         try
         {
@@ -70,12 +71,16 @@ internal sealed class AgentModule : Module
                 "ArcGIS Pro Agent bridge stopped after cancellation.",
                 flush: true);
         }
-        catch (Exception ex)
+        catch (Exception)
         {
             ArcGisEventLog.Write(
                 ArcGisEventLog.EventType.Error,
-                $"ArcGIS Pro Agent bridge stopped unexpectedly: {ex.GetType().Name}: {ex.Message}",
+                "ArcGIS Pro Agent bridge stopped unexpectedly.",
                 flush: true);
+        }
+        finally
+        {
+            _privacyBoundary?.Dispose();
         }
     }
 }

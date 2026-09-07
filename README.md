@@ -1,5 +1,7 @@
 # ArcGIS Pro 智能助手
 
+> GeoVault 接入分支：新增独立加密/脱敏模块，默认拦截未适配操作。请先阅读 [本地新版接入指南](docs/geovault-integration.md)。本分支的主项目接线仅针对 GitHub 参考版；不要覆盖你本地已新增功能的源码。尚未完成 Windows/ArcGIS 实机及操作系统隔离验收。
+
 ArcGIS Pro 智能助手是一套仅在当前 Windows 用户会话中运行的本机桌面应用。它通过官方 Codex App Server 使用 ChatGPT 订阅账号登录，以受约束的 MCP 工具连接 ArcGIS Pro Add-In；应用不会接收 API Key、复制登录令牌，也不会把 GIS 数据视为安装文件。
 
 当前可交付的 Windows 预览版为 `0.2.0-preview.1`；它建立在 `0.1.0` Phase 2 的受约束读取、选择和导航切片之上，包含：

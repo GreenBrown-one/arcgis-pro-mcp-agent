@@ -25,6 +25,7 @@
   <ItemGroup>
     <ProjectReference Include="..\ArcGISProAgent.Contracts\ArcGISProAgent.Contracts.csproj" />
     <ProjectReference Include="..\ArcGISProAgent.Bridge\ArcGISProAgent.Bridge.csproj" />
+    <ProjectReference Include="..\ArcGISProAgent.GeoVault\ArcGISProAgent.GeoVault.csproj" />
   </ItemGroup>
 
   <ItemGroup>
