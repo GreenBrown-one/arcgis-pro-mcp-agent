@@ -376,3 +376,8 @@ FodyWeavers.xsd
 
 # Local Graphify code-knowledge graph
 /graphify-out/
+
+# GeoVault production state must never enter source control (not an ACL).
+*.dpapi
+*.gvlt
+*.gvlt.*.tmp
