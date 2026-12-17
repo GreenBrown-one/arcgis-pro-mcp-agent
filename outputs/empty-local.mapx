@@ -1,0 +1,159 @@
+{
+  "type": "CIMMapDocument",
+  "version": "3.7.0",
+  "build": 1904,
+  "mapDefinition": {
+    "type": "CIMMap",
+    "name": "Local analysis map",
+    "uRI": "CIMPATH=____/____.json",
+    "sourceModifiedTime": {
+      "type": "TimeInstant"
+    },
+    "useSourceMetadata": true,
+    "illumination": {
+      "type": "CIMIlluminationProperties",
+      "ambientLight": 50,
+      "sunPositionX": -0.61237243569579,
+      "sunPositionY": 0.61237243569579,
+      "sunPositionZ": 0.5,
+      "illuminationSource": "AbsoluteSunPosition",
+      "sunAzimuth": 315,
+      "sunAltitude": 30,
+      "showStars": true,
+      "enableAmbientOcclusion": true,
+      "enableEyeDomeLighting": true
+    },
+    "defaultViewingMode": "Map",
+    "mapType": "Map",
+    "groundElevationSurfaceLayer": "CIMPATH=map/ground.json",
+    "defaultColorVisionDeficiencyMode": "None",
+    "defaultExtent": {
+      "xmin": 0,
+      "ymin": 0,
+      "xmax": 1,
+      "ymax": 1,
+      "spatialReference": {
+        "wkid": 102100,
+        "latestWkid": 3857,
+        "xyTolerance": 0.001,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -20037700,
+        "falseY": -30241100,
+        "xyUnits": 10000,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "defaultFieldOfView": 55,
+    "generalPlacementProperties": {
+      "type": "CIMMaplexGeneralPlacementProperties",
+      "invertedLabelTolerance": 2,
+      "unplacedLabelColor": {
+        "type": "CIMRGBColor",
+        "values": [
+          255,
+          0,
+          0,
+          100
+        ]
+      },
+      "keyNumberGroups": [
+        {
+          "type": "CIMMaplexKeyNumberGroup",
+          "delimiterCharacter": ".",
+          "horizontalAlignment": "Left",
+          "maximumNumberOfLines": 20,
+          "minimumNumberOfLines": 2,
+          "name": "默认",
+          "numberResetType": "None",
+          "keyNumberMethod": "PreventUnplacedLabels"
+        }
+      ],
+      "placementQuality": "High"
+    },
+    "snappingProperties": {
+      "type": "CIMSnappingProperties",
+      "xYTolerance": 10,
+      "xYToleranceUnit": "SnapXYToleranceUnitPixel",
+      "snapToSketchEnabled": true,
+      "snapRequestType": "SnapRequestType_GeometricAndVisualSnapping",
+      "isZSnappingEnabled": true,
+      "snapTipDisplayParts": 3
+    },
+    "spatialReference": {
+      "wkid": 102100,
+      "latestWkid": 3857,
+      "xyTolerance": 0.001,
+      "zTolerance": 0.001,
+      "mTolerance": 0.001,
+      "falseX": -20037700,
+      "falseY": -30241100,
+      "xyUnits": 10000,
+      "falseZ": -100000,
+      "zUnits": 10000,
+      "falseM": -100000,
+      "mUnits": 10000
+    },
+    "colorModel": "RGB",
+    "scaleDisplayFormat": "Value",
+    "clippingMode": "None",
+    "nearPlaneClipDistanceMode": "Automatic",
+    "rGBColorProfile": "sRGB IEC61966-2.1",
+    "cMYKColorProfile": "U.S. Web Coated (SWOP) v2",
+    "autoFillFeatureCache": true,
+    "useMasking": true,
+    "locationDisplayUnit": -1,
+    "elevationDisplayUnit": -1
+  },
+  "elevationSurfaceLayerDefinitions": [
+    {
+      "type": "CIMElevationSurfaceLayer",
+      "name": "地面",
+      "uRI": "CIMPATH=map/ground.json",
+      "useSourceMetadata": true,
+      "description": "地面",
+      "expanded": true,
+      "layer3DProperties": {
+        "type": "CIM3DLayerProperties",
+        "castShadows": true,
+        "isLayerLit": true,
+        "layerFaceCulling": "None",
+        "preloadTextureCutoffHigh": 0.3,
+        "preloadTextureCutoffLow": 0.6,
+        "textureCutoffHigh": 0.3,
+        "textureCutoffLow": 0.6,
+        "useCompressedTextures": true,
+        "verticalExaggeration": 1,
+        "exaggerationMode": "ScaleZ",
+        "lighting": "OneSideDataNormal",
+        "optimizeMarkerTransparency": true
+      },
+      "layerType": "Operational",
+      "showLegends": false,
+      "visibility": true,
+      "displayCacheType": "Permanent",
+      "maxDisplayCacheAge": 5,
+      "showPopups": true,
+      "serviceLayerID": -1,
+      "refreshRate": -1,
+      "refreshRateUnit": "esriTimeUnitsSeconds",
+      "blendingMode": "Alpha",
+      "allowDrapingOnIntegratedMesh": true,
+      "elevationMode": "BaseGlobeSurface",
+      "verticalExaggeration": 1,
+      "color": {
+        "type": "CIMRGBColor",
+        "values": [
+          255,
+          255,
+          255,
+          100
+        ]
+      },
+      "surfaceTINShadingMode": "Smooth"
+    }
+  ]
+}

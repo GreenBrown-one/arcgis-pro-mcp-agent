@@ -1,0 +1,22 @@
+ArcGIS 成果工作台   v0.3.0   |   Windows x64   |   新增原创部分仅限非商业使用
+
+1   完整解压 ZIP 后双击 ArcGIS-Outputs.exe。请保留 app 文件夹。
+    需要本机已授权的 ArcGIS Pro 3.7 及默认 ArcPy 环境，无需安装 MCP 或插件。
+
+2   想先试用时保留“合成示例”，选择输出位置，点击“预览范围并确认生成”。
+    核对后会新建工程、文件 GDB、PDF、PNG、CSV 和核验清单。这个示例不调用模型。
+
+3   处理自己的数据时，选择 SHP、GDB、TIFF 或 APRX，填写需求。
+    点“复制给任意 LLM”，发给你使用的模型，再把返回的 JSON 粘贴回来。
+    也可点“连接模型生成方案”填写兼容的模型接口。发送前可检查内容，接口可能计费。
+
+4   检查右侧方案，选好输出位置，预览并确认。完成后点“打开成果目录”。
+    核对 verified.json、图面与数据引用。分享前请检查目录里是否有敏感信息。
+    不在需求里填写私密资料、真实路径或密钥。仅打开可信工程。
+
+用法与排查见 app/README.md。许可范围见 LICENSE。
+
+Extract everything and double-click ArcGIS-Outputs.exe. Requires licensed ArcGIS Pro
+3.7 and ArcPy. Use the built-in synthetic example or supply a model-generated JSON
+plan and review before running. No MCP or add-in needed. The UI is in Chinese.
+Noncommercial use only for new original contributions.

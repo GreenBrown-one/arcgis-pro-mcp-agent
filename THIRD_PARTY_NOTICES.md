@@ -1,5 +1,16 @@
 # Third-party notices
 
+## ArcGIS Outputs for Windows
+
+The new outputs/ application and its distribution are covered by the
+[noncommercial license](LICENSE) for original contributions. ArcGIS Pro,
+ArcPy, the Python and Tcl/Tk runtimes, and the Windows .NET Framework are
+external prerequisites. None are bundled. The synthetic example uses
+fictional geometry. The notices below concern other components in the
+source repository, which are not included in the Outputs application.
+
+## Earlier assistant preview
+
 The previous AI assistant preview packages source-derived components from
 [nicogis/MCP-Server-ArcGIS-Pro-AddIn](https://github.com/nicogis/MCP-Server-ArcGIS-Pro-AddIn),
 revision `e3383804d1682ed56b8e9dffda3e639064fb5230`. Its MIT license is copied

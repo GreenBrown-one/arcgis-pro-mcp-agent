@@ -1,0 +1,8 @@
+{
+  "title": "示例街区缓冲带分布图",
+  "action": "buffer",
+  "meters": 120,
+  "theme": "jade",
+  "dpi": 150,
+  "outputs": ["aprx", "gdb", "csv", "pdf", "png"]
+}

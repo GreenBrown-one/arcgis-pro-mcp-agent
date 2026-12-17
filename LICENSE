@@ -2,7 +2,7 @@ GreenBrown-one Noncommercial License 1.0 / 非商业使用许可 1.0
 Copyright (c) 2026 GreenBrown-one
 
 1. 范围
-本仓库新增的 library/ 项目资料库及其对应发布包适用下列条款。
+本仓库新增的 outputs/ 成果工作台、library/ 项目资料库及其对应发布包适用下列条款。
 本许可适用于 GreenBrown-one 在本版本中有权授权且未另行授权的原创部分，包括源码、
 可执行程序中的相应部分、文档和示例。第三方组件及已按 MIT 等许可发布的部分继续
 适用各自许可。既有授权不因此撤销或缩减。详情见 THIRD_PARTY_NOTICES.md 和 licenses/。
@@ -31,7 +31,7 @@ Copyright (c) 2026 GreenBrown-one
 
 English translation (the Chinese text controls in case of discrepancy)
 
-1. Scope. The new library/ application and its corresponding distribution are covered.
+1. Scope. The new outputs/ and library/ applications and their distributions are covered.
 This license covers original material that GreenBrown-one is entitled to
 license in this release and has not separately licensed, including the corresponding
 parts of source, binaries, documentation and examples. Third-party components and
