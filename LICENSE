@@ -1,21 +1,68 @@
-MIT License
-
+GreenBrown-one Noncommercial License 1.0 / 非商业使用许可 1.0
 Copyright (c) 2026 GreenBrown-one
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. 范围
+本仓库新增的 library/ 项目资料库及其对应发布包适用下列条款。
+本许可适用于 GreenBrown-one 在本版本中有权授权且未另行授权的原创部分，包括源码、
+可执行程序中的相应部分、文档和示例。第三方组件及已按 MIT 等许可发布的部分继续
+适用各自许可。既有授权不因此撤销或缩减。详情见 THIRD_PARTY_NOTICES.md 和 licenses/。
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. 授权
+在遵守本许可的条件下，任何人均可在全球范围免费获取、运行、研究、复制、修改本软件，
+并以源码或二进制形式免费再分发原版或修改版，仅限非商业目的，例如个人学习、
+非商业教学、公益活动及非商业研究。允许在 GitHub 等代码托管平台公开托管和派生仓库。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. 禁止商用
+未经权利人另行书面授权，不得将本许可覆盖的内容直接或间接用于获取商业利益、
+商业竞争优势或金钱报酬的活动。禁止情形包括销售、收费分发、付费插件、商业产品集成、
+商业机构内部经营或生产、收费托管或 API 服务、付费咨询、代做及收费项目交付。
+使用免费版本或修改版、通过第三方收费、将软件作为附赠组件，均不豁免上述限制。
+本许可不取得用户输入数据或独立生成成果的所有权，生成这些成果时使用软件仍受本条约束。
+
+4. 再分发
+必须保留版权、署名、本许可全文及第三方声明，明确标注修改内容和日期。再分发时，
+受本许可覆盖的原有部分及其衍生修改必须继续按本许可提供。不得暗示作者、Esri 或
+其他权利人背书。不得使用本许可限制接收者已独立获得的第三方权利。
+
+5. 免责声明
+软件按现状提供。在法律允许的最大范围内，权利人不提供任何明示或默示保证，
+对使用或无法使用本软件导致的损失不承担责任。请自行备份数据，核查输入、
+许可条件和分析结论。违反本许可的，本许可授予的权利自动终止。其他权利保留。
+
+English translation (the Chinese text controls in case of discrepancy)
+
+1. Scope. The new library/ application and its corresponding distribution are covered.
+This license covers original material that GreenBrown-one is entitled to
+license in this release and has not separately licensed, including the corresponding
+parts of source, binaries, documentation and examples. Third-party components and
+material previously released under MIT or other licenses retain their respective
+terms. This license does not revoke or narrow any prior grant. See
+THIRD_PARTY_NOTICES.md and licenses/.
+
+2. Grant. Subject to these terms, anyone worldwide may obtain, run, study, copy,
+modify and redistribute the original or modified software in source or binary form
+free of charge for noncommercial purposes only, including personal study,
+noncommercial teaching, public benefit activities and noncommercial research.
+Public hosting and forking on code hosting platforms such as GitHub are allowed.
+
+3. No commercial use. Without separate written permission from the rights holder,
+covered material may not be used directly or indirectly to obtain commercial
+benefit, competitive business advantage or monetary compensation. Prohibited uses
+include sale, paid distribution, paid plugins, integration into commercial products,
+internal business operations or production, commercial hosting or APIs, paid
+consultancy, contract work and paid project delivery. Free or modified versions,
+third-party billing and bundling at no additional charge do not avoid this rule.
+No ownership of user data or independently generated results is claimed. Use of
+the software to generate those results remains subject to this clause.
+
+4. Redistribution. Preserve copyright, attribution, this entire license and
+third-party notices. Clearly describe and date modifications. Redistribute covered
+material and derivative modifications to it under these terms. Do not imply
+endorsement by the author, Esri or other rights holders. Do not restrict rights
+independently granted by third parties.
+
+5. Disclaimer. The software is supplied as is. To the fullest extent permitted
+by law, the rights holders disclaim all express and implied warranties and liability
+for losses arising from use or inability to use the software. Back up data and
+check inputs, licenses and results. Breach automatically terminates rights granted
+under this license. All other rights are reserved.

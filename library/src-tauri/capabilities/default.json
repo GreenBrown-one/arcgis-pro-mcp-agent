@@ -1,0 +1,10 @@
+{
+  "identifier": "default",
+  "description": "Local library",
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "core:default"
+  ]
+}

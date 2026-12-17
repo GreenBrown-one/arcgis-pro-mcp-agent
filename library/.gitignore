@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.tsbuildinfo
+src-tauri/target/
+src-tauri/gen/
+__pycache__/
+
+!src-tauri/src/bin/
+!src-tauri/src/bin/project-library-cli.rs

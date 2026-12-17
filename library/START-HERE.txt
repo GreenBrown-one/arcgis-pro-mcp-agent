@@ -1,0 +1,17 @@
+ArcGIS 项目资料库 · Windows x64 · 简体中文
+非商业使用许可见 LICENSE，旧版和第三方许可见 THIRD_PARTY_NOTICES.md。
+
+1. 完整解压 ZIP 到本地目录，双击 ArcGIS-Project-Library.exe。
+   需要 Microsoft Edge WebView2 运行时。资料整理无需登录、AI 或 ArcGIS。
+2. 只想检查一个已有成果，可以直接点“检查 APRX 或 TIFF”或“检查文件 GDB”。
+   需本机安装并授权 ArcGIS Pro 3.7 和默认 ArcPy 环境。GDB 请选择整个 .gdb 文件夹。
+   只打开可信文件，工程可能引用外部数据。结果摘要显示在资料库页面。
+3. 要整理和备份一整个项目，请先选两个独立存放位置，再点“＋ 选择项目，先备份再迁入”。
+   先用小型测试目录体验。核对库内文件和地图引用后，再决定是否清理源目录。
+   完整项目导出包含原始资料，分享前请自行检查。
+4. 未签名预览版，运行前请核对 GitHub 发布页提供的 SHA-256 校验文件。
+   本包不含其他项目配置、AI 助手、ArcGIS 安装文件或许可。详细说明见 README.md。
+
+Extract the full ZIP and run ArcGIS-Project-Library.exe. Windows x64 and WebView2
+are required. Native file checks require licensed ArcGIS Pro 3.7 and ArcPy.
+The interface is in Simplified Chinese. Noncommercial use only for original additions.
